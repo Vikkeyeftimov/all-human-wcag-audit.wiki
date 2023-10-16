@@ -16,5 +16,6 @@ De website heeft een 88% toegankelijkheid, daar kan zeker iets verbeterd worden 
 Zoom is niet mogelijk op de website en dat zorgt voor moeite voor mensen die niet goed kunnen kijken. Om dit te verbeteren zal een zoom toevoeging top zijn. 
 Net als zekaj.nl/ns/ is er een probleem bij de achtergrond en voorgrond dat het geen duidelijk verschil is en dat sommige mensen het verschil niet goed kan zien. beste om dit te verbeteren is om kleur van achtergrond of voorgrond te veranderen naar een kleur die minder op elkaar lijkt.
 
-
+Keyboard:
+Met je toetsenbord is de Ferrari website zeker te gebruiken met tab kan je overal komen dus het is zeker toegankelijk.
 
