@@ -19,3 +19,6 @@ Net als zekaj.nl/ns/ is er een probleem bij de achtergrond en voorgrond dat het 
 Keyboard:
 Met je toetsenbord is de Ferrari website zeker te gebruiken met tab kan je overal komen dus het is zeker toegankelijk.
 
+Screenreader:
+Screenreader doet het erg goed. het werkt samen met tab goed.
+
