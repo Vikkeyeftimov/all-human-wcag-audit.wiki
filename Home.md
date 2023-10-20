@@ -22,3 +22,4 @@ Met je toetsenbord is de Ferrari website zeker te gebruiken met tab kan je overa
 Screenreader:
 Screenreader doet het erg goed. het werkt samen met tab goed.
 
+
